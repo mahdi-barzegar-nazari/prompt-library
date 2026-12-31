@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+### Changed (December 2026 review)
+
+- **Platform advice updated.** ChatGPT custom GPTs and Gemini Gems no longer exist for most users; the README, platform guide, and bug form now point to Projects and Skills.
+- **Prompts updated for current assistants.** Voice input (English coach), saved memory (study planner, career coach, self-discovery), search tools and version drift (coding and career coaches), timing limits (memory trainer), vendor names that are part of the task (compiler), self-harm guidance (tutor, English coach, self-discovery), and hidden text aimed at screeners (career coach).
+- **Coding example** now says Express 4, because Express 5 forwards async errors itself.
+- **CI and tooling:** `actions/checkout@v7`, `actions/setup-python@v7`, Python 3.15 in the test matrix, Ruff 0.16, newer pre-commit hooks, and `help.openai.com` excluded from the link check (it tends to block bots).
+- **Docs sources** now point to the current vendor guides.
+- Four smoke checks added. None of the new behavior has been run on a model yet.
+
 ### Changed
 
 - **Prompts moved to `prompts/`.** All prompt files are byte-identical to the previous release; only their location changed. Update any links that pointed at the repository root.

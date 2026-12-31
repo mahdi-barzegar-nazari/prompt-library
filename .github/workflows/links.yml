@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-concurrency 4 "**/*.md"
+          args: --no-progress --max-concurrency 4 --exclude help.openai.com "**/*.md"
           fail: true

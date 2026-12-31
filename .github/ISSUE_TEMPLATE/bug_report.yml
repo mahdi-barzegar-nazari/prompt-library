@@ -23,7 +23,7 @@ body:
     id: model
     attributes:
       label: Model and platform
-      placeholder: "e.g. model name and version, Project / Custom GPT / Gem / API"
+      placeholder: "e.g. model name and version, Project / Skill / API"
     validations:
       required: true
   - type: textarea

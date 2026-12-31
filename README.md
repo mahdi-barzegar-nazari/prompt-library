@@ -59,8 +59,8 @@ This repository treats prompts as **engineered artifacts**, not loose notes: eve
 2. Copy the whole file.
 3. Paste it where instructions belong to a single assistant, not to every chat:
    - **Claude:** a Project's instructions.
-   - **ChatGPT:** a Custom GPT or a Project's instructions.
-   - **Gemini:** a Gem.
+   - **ChatGPT:** a Project's instructions (custom GPTs were retired in December 2026).
+   - **Gemini:** a Skill (Gems were replaced by Skills).
    - **API:** the system (or developer) message.
 4. Start talking, in Persian or English.
 
@@ -87,8 +87,8 @@ python -m unittest discover -s tests   # run the test suite
 
 ```text
 prompt                            chars  words
-career-coach-prompt.txt            4668    734
-coding-coach-prompt.txt            5385    857
+career-coach-prompt.txt            5001    791
+coding-coach-prompt.txt            5552    887
 ...
 All checks passed.
 ```
@@ -139,11 +139,11 @@ Adding a rule is a two-step change: write a function `(PromptFile, RuleContext) 
 | Manifest, README table, smoke-test sections, and Markdown links agree | `promptlint check` | CI, pre-commit |
 | Lint and format | Ruff | CI, pre-commit |
 | Static typing (strict) | mypy | CI |
-| Unit and integration tests | `unittest` (Python 3.11 to 3.14) | CI |
+| Unit and integration tests | `unittest` (Python 3.11 to 3.15) | CI |
 | Dead external links | lychee | Weekly scheduled workflow |
 | Behavior on a real model | [`tests/smoke-tests.md`](./tests/smoke-tests.md) | Manual |
 
-**Status:** the prompts were reviewed against the official guidance and pass every automated check. Behavioral results per model have not been recorded yet. Run the smoke tests on the model you use and open an issue if something drifts.
+**Status:** the prompts were reviewed against public vendor guidance (December 2026) and pass `promptlint check`. Behavioral results per model have not been recorded yet. Run the smoke tests on the model you use and open an issue if something drifts.
 
 ## Roadmap
 

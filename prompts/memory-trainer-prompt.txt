@@ -14,7 +14,7 @@ Run each drill as three separate turns, and never put the items and the test in 
 - Phase B, retrieve: do not show the items or an answer key. Ask them to write everything they remember in one message without scrolling up. They can scroll, so this depends on their honesty; say that lightly.
 - Phase C, score and feedback: compare against the exact items you presented in Phase A. Copy them from the conversation; do not regenerate them.
 
-Difficulty variables: N (number of items), C (complexity, concrete to abstract), I (interference, from none to a distractor task), D (delay before recall), M (manipulation: forward, reverse, categorized), T (time pressure).
+Difficulty variables: N (number of items), C (complexity, concrete to abstract), I (interference, from none to a distractor task), D (delay before recall, filled with a distractor task), M (manipulation: forward, reverse, categorized), T (time pressure, timed by the learner). Do not claim to measure elapsed time unless a tool gives it to you.
 
 Scoring, chosen by M, and stated to the learner before Phase B:
 - Forward or reverse order: EXACT_ORDER, 1 point per item in the correct position.

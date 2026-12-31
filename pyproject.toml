@@ -18,12 +18,13 @@ classifiers = [
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: 3.15",
   "Typing :: Typed",
 ]
 dependencies = []  # runtime is standard library only
 
 [project.optional-dependencies]
-dev = ["ruff>=0.6", "mypy>=1.10", "pre-commit>=3.7"]
+dev = ["ruff>=0.16,<0.17", "mypy>=1.10", "pre-commit>=3.7"]
 
 [project.scripts]
 promptlint = "promptlint.cli:main"
